@@ -52,4 +52,8 @@
     <loc>https://www.gameignix.com/white-label-casino</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.gameignix.com/blog/stages-of-game-development</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>

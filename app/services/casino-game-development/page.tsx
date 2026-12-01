@@ -9,6 +9,12 @@ const CasinoGameClient = dynamic(
 
 export async function generateMetadata(): Promise<Metadata> {
   const canonical = `${SITE}/services/casino-game-development`;
+
+  const ogImage = `${SITE}/common/ogimage/casino-game-development-company.jpeg`;
+  const ogTitle = "Casino Game Development Company | GameIgnix";
+  const ogDescription =
+    "GameIgnix is a premier casino game development company with skilled casino game developers building secure, engaging, and custom casino games.";
+    
   return {
       title: "Casino Game Development Company | GameIgnix",
       description: "GameIgnix is a premier casino game development company with skilled casino game developers building secure, engaging, and custom casino games.",
@@ -25,26 +31,33 @@ export async function generateMetadata(): Promise<Metadata> {
     ],
     alternates: { canonical },
     openGraph: {
-      title: "Casino Game Development Company | GameIgnix",
-      description: "GameIgnix is a premier casino game development company with skilled casino game developers building secure, engaging, and custom casino games.",
-      url: canonical,
-      siteName: "GameIgnix",
-      type: "website",
-      images: [
-        {
-          url: "https://www.gameignix.com/common/ogimage/casino-game-development.jpeg",
-          width: 1200,
-          height: 630,
-          alt: "Casino Game Development Company | GameIgnix",
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: "Casino Game Development Company | GameIgnix",
-      description: "GameIgnix is a premier casino game development company with skilled casino game developers building secure, engaging, and custom casino games.",
-      images: ["https://www.gameignix.com/common/ogimage/casino-game-development.jpeg"],
-    },
+        type: "website",
+        siteName: "Softean",
+        locale: "en_US",
+        url: canonical,
+        title: ogTitle,
+        description: ogDescription,
+        images: [
+          {
+            url: ogImage,
+            width: 1200,
+            height: 630,
+            alt: "Casino game development company | GameIgnix",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        site: "@softeanofficial",
+        title: ogTitle,
+        description: ogDescription,
+        images: [
+          {
+            url: ogImage,
+            alt: "Casino game development company | GameIgnix",
+          },
+        ],
+      },
   };
 }
 

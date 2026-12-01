@@ -9,6 +9,12 @@ const Web3GameClient = dynamic(
 
 export async function generateMetadata(): Promise<Metadata> {
   const canonical = `${SITE}/services/web3-game-development`;
+
+  const ogImage = `${SITE}/common/ogimage/web3-game-development-company.jpeg`;
+  const ogTitle = "Web3 Game Development Company | Web3 Game Developers";
+  const ogDescription =
+    "GameIgnix is a leading Web3 game development company that creates blockchain, NFT, and play-to-earn games with expert developers and designers.";
+
   return {
       title: "Web3 Game Development Company | Web3 Game Developers",
       description: "GameIgnix is a leading Web3 game development company that creates blockchain, NFT, and play-to-earn games with expert developers and designers.",
@@ -26,25 +32,32 @@ export async function generateMetadata(): Promise<Metadata> {
     ],
     alternates: { canonical },
     openGraph: {
-      title: "Web3 Game Development Company | Web3 Game Developers",
-      description: "GameIgnix is a leading Web3 game development company that creates blockchain, NFT, and play-to-earn games with expert developers and designers.",
-      url: canonical,
-      siteName: "GameIgnix",
       type: "website",
+      siteName: "Softean",
+      locale: "en_US",
+      url: canonical,
+      title: ogTitle,
+      description: ogDescription,
       images: [
         {
-          url: "https://www.gameignix.com/common/ogimage/web3-game-development.jpeg",
+          url: ogImage,
           width: 1200,
           height: 630,
-          alt: "Web3 Game Development Company | GameIgnix",
+          alt: "Web3 game development company - GameIgnix",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Web3 Game Development Company | Web3 Game Developers",
-      description: "GameIgnix is a leading Web3 game development company that creates blockchain, NFT, and play-to-earn games with expert developers and designers.",
-      images: ["https://www.gameignix.com/common/ogimage/web3-game-development.jpeg"],
+      site: "@softeanofficial",
+      title: ogTitle,
+      description: ogDescription,
+      images: [
+        {
+          url: ogImage,
+          alt: "Web3 game development company - GameIgnix",
+        },
+      ],
     },
   };
 }

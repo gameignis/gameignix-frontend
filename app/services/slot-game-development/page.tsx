@@ -9,6 +9,12 @@ const SlotGameClient = dynamic(
 
 export async function generateMetadata(): Promise<Metadata> {
   const canonical = `${SITE}/services/slot-game-development`;
+
+  const ogImage = `${SITE}/common/ogimage/slot-game-development-company.jpeg`;
+  const ogTitle = "Slot Game Development Company | Slot Game Developers";
+  const ogDescription =
+    "Hire GameIgnix, a top Slot game development company, to build stunning custom slot machines and game apps. Our Slot game developers turn ideas into hits.";
+
   return {
       title: "Slot Game Development Company | Slot Game Developers",
       description: "Hire GameIgnix, a top Slot game development company, to build stunning custom slot machines and game apps. Our Slot game developers turn ideas into hits.",
@@ -25,25 +31,32 @@ export async function generateMetadata(): Promise<Metadata> {
     ],
     alternates: { canonical },
     openGraph: {
-      title: "Slot Game Development Company | Slot Game Developers",
-      description: "Hire GameIgnix, a top Slot game development company, to build stunning custom slot machines and game apps. Our Slot game developers turn ideas into hits.",
-      url: canonical,
-      siteName: "GameIgnix",
       type: "website",
+      siteName: "Softean",
+      locale: "en_US",
+      url: canonical,
+      title: ogTitle,
+      description: ogDescription,
       images: [
         {
-          url: "https://www.gameignix.com/common/ogimage/slot-game-development-company.jpeg",
+          url: ogImage,
           width: 1200,
           height: 630,
-          alt: "Slot Game Development Company | GameIgnix",
+          alt: "Slot game development company - GameIgnix",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Slot Game Development Company | Slot Game Developers",
-      description: "Hire GameIgnix, a top Slot game development company, to build stunning custom slot machines and game apps. Our Slot game developers turn ideas into hits.",
-      images: ["https://www.gameignix.com/common/ogimage/slot-game-development-company.jpeg"],
+      site: "@softeanofficial",
+      title: ogTitle,
+      description: ogDescription,
+      images: [
+        {
+          url: ogImage,
+          alt: "Slot game development company - GameIgnix",
+        },
+      ],
     },
   };
 }

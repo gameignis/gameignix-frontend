@@ -9,6 +9,12 @@ const PokerGameClient = dynamic(
 
 export async function generateMetadata(): Promise<Metadata> {
   const canonical = `${SITE}/services/poker-game-development`;
+
+  const ogImage = `${SITE}/common/ogimage/poker-game-development-company.jpeg`;
+  const ogTitle = "Poker Game Development Company | Poker Game Developers";
+  const ogDescription =
+    "As a top poker game development company, GameIgnix delivers high-quality poker software with stunning graphics, smooth gameplay, and advanced features.";
+
   return {
       title: "Poker Game Development Company | Poker Game Developers",
       description: "As a top poker game development company, GameIgnix delivers high-quality poker software with stunning graphics, smooth gameplay, and advanced features.",
@@ -26,25 +32,32 @@ export async function generateMetadata(): Promise<Metadata> {
     ],
     alternates: { canonical },
     openGraph: {
-      title: "Poker Game Development Company | Poker Game Developers",
-      description: "As a top poker game development company, GameIgnix delivers high-quality poker software with stunning graphics, smooth gameplay, and advanced features.",
-      url: canonical,
-      siteName: "GameIgnix",
       type: "website",
+      siteName: "Softean",
+      locale: "en_US",
+      url: canonical,
+      title: ogTitle,
+      description: ogDescription,
       images: [
         {
-          url: "https://www.gameignix.com/common/ogimage/poker-game-development.jpeg",
+          url: ogImage,
           width: 1200,
           height: 630,
-          alt: "Poker Game Development Company | GameIgnix",
+          alt: "Poker game development company | GameIgnix",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Poker Game Development Company | Poker Game Developers",
-      description: "As a top poker game development company, GameIgnix delivers high-quality poker software with stunning graphics, smooth gameplay, and advanced features.",
-      images: ["https://www.gameignix.com/common/ogimage/poker-game-development.jpeg"],
+      site: "@softeanofficial",
+      title: ogTitle,
+      description: ogDescription,
+      images: [
+        {
+          url: ogImage,
+          alt: "Poker game development company | GameIgnix",
+        },
+      ],
     },
   };
 }

@@ -9,6 +9,12 @@ const MobileGameClient = dynamic(
 
 export async function generateMetadata(): Promise<Metadata> {
   const canonical = `${SITE}/services/mobile-game-development`;
+
+  const ogImage = `${SITE}/common/ogimage/mobile-game-development-company.jpeg`;
+  const ogTitle = "Mobile Game Development Company | Mobile Game Developers";
+  const ogDescription =
+    "GameIgnix specializes in mobile game development and game app development, creating engaging, next-gen games with expert mobile game developers.";
+
   return {
       title: "Mobile Game Development Company | Mobile Game Developers",
       description: "GameIgnix specializes in mobile game development and game app development, creating engaging, next-gen games with expert mobile game developers.",
@@ -26,25 +32,32 @@ export async function generateMetadata(): Promise<Metadata> {
     ],
     alternates: { canonical },
     openGraph: {
-      title: "Mobile Game Development Company | Mobile Game Developers",
-      description: "GameIgnix specializes in mobile game development and game app development, creating engaging, next-gen games with expert mobile game developers.",
-      url: canonical,
-      siteName: "GameIgnix",
       type: "website",
+      siteName: "Softean",
+      locale: "en_US",
+      url: canonical,
+      title: ogTitle,
+      description: ogDescription,
       images: [
         {
-          url: "https://www.gameignix.com/common/ogimage/mobile-game-development.jpeg",
+          url: ogImage,
           width: 1200,
           height: 630,
-          alt: "Mobile Game Development Company | GameIgnix",
+          alt: "Mobile game development company | GameIgnix",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Mobile Game Development Company | GameIgnix",
-      description: "GameIgnix specializes in mobile game development and game app development, creating engaging, next-gen games with expert mobile game developers.",
-      images: ["https://www.gameignix.com/common/ogimage/mobile-game-development.jpeg"],
+      site: "@softeanofficial",
+      title: ogTitle,
+      description: ogDescription,
+      images: [
+        {
+          url: ogImage,
+          alt: "Mobile game development company | GameIgnix",
+        },
+      ],
     },
   };
 }

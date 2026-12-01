@@ -23,33 +23,33 @@ export async function generateMetadata(): Promise<Metadata> {
         canonical,
       },
       openGraph: {
-      type: "website",
-      siteName: "Softean",
-      locale: "en_US",
-      url: canonical,
-      title: ogTitle,
-      description: ogDescription,
-      images: [
-        {
-          url: ogImage,
-          width: 1200,
-          height: 630,
-          alt: "White Label Online Casino | GameIgnix",
-        },
-      ],
-     },
-     twitter: {
-      card: "summary_large_image",
-      site: "@softeanofficial",
-      title: ogTitle,
-      description: ogDescription,
-      images: [
-        {
-          url: ogImage,
-          alt: "White Label Online Casino | GameIgnix",
-        },
-      ],
-     },
+        type: "website",
+        siteName: "Softean",
+        locale: "en_US",
+        url: canonical,
+        title: ogTitle,
+        description: ogDescription,
+        images: [
+          {
+            url: ogImage,
+            width: 1200,
+            height: 630,
+            alt: "White label online casino - GameIgnix",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        site: "@softeanofficial",
+        title: ogTitle,
+        description: ogDescription,
+        images: [
+          {
+            url: ogImage,
+            alt: "White label online casino - GameIgnix",
+          },
+        ],
+      },
   };
 }
 

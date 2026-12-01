@@ -9,6 +9,12 @@ const UnityGameClient = dynamic(
 
 export async function generateMetadata(): Promise<Metadata> {
   const canonical = `${SITE}/services/unity-game-development`;
+
+  const ogImage = `${SITE}/common/ogimage/unity-game-development-company.jpeg`;
+  const ogTitle = "Unity Game Development Company | Unity 3D Game Developers";
+  const ogDescription =
+    "GameIgnix is a Unity game development company crafting immersive 2D, 3D, AR & VR games. Hire expert Unity game developers to bring your vision to life.";
+
   return {
       title: "Unity Game Development Company | Unity 3D Game Developers",
       description: "GameIgnix is a Unity game development company crafting immersive 2D, 3D, AR & VR games. Hire expert Unity game developers to bring your vision to life.",
@@ -27,25 +33,32 @@ export async function generateMetadata(): Promise<Metadata> {
     ],
     alternates: { canonical },
     openGraph: {
-      title: "Unity Game Development Company | Unity 3D Game Developers",
-      description: "GameIgnix is a Unity game development company crafting immersive 2D, 3D, AR & VR games. Hire expert Unity game developers to bring your vision to life.",
-      url: canonical,
-      siteName: "GameIgnix",
       type: "website",
+      siteName: "Softean",
+      locale: "en_US",
+      url: canonical,
+      title: ogTitle,
+      description: ogDescription,
       images: [
         {
-          url: "https://www.gameignix.com/common/ogimage/unity-game-development-company.jpeg",
+          url: ogImage,
           width: 1200,
           height: 630,
-          alt: "Unity Game Development Company | GameIgnix",
+          alt: "Unity game development company - GameIgnix",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Unity Game Development Company | Unity 3D Game Developers",
-      description: "GameIgnix is a Unity game development company crafting immersive 2D, 3D, AR & VR games. Hire expert Unity game developers to bring your vision to life.",
-      images: ["https://www.gameignix.com/common/ogimage/unity-game-development-company.jpeg"],
+      site: "@softeanofficial",
+      title: ogTitle,
+      description: ogDescription,
+      images: [
+        {
+          url: ogImage,
+          alt: "Unity game development company - GameIgnix",
+        },
+      ],
     },
   };
 }

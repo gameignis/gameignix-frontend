@@ -9,6 +9,12 @@ const BlockchainGameClient = dynamic(
 
 export async function generateMetadata(): Promise<Metadata> {
   const canonical = `${SITE}/services/blockchain-game-development`;
+
+  const ogImage = `${SITE}/common/ogimage/blockchain-game-development-company.jpeg`;
+  const ogTitle = "Blockchain Game Development Company | GameIgnix";
+  const ogDescription =
+    "GameIgnix is a top blockchain game development company crafting NFT, play-to-earn, and Crypto games with cutting-edge design and expert developers.";
+
   return {
       title: "Blockchain Game Development Company | GameIgnix",
       description: "GameIgnix is a top blockchain game development company crafting NFT, play-to-earn, and Crypto games with cutting-edge design and expert developers.",
@@ -26,26 +32,33 @@ export async function generateMetadata(): Promise<Metadata> {
     ],
     alternates: { canonical },
     openGraph: {
-      title: "Blockchain Game Development Company | GameIgnix",
-      description: "GameIgnix is a top blockchain game development company crafting NFT, play-to-earn, and Crypto games with cutting-edge design and expert developers.",
-      url: canonical,
-      siteName: "GameIgnix",
-      type: "website",
-      images: [
-        {
-          url: "https://www.gameignix.com/common/ogimage/blockchain-game-development.jpeg",
-          width: 1200,
-          height: 630,
-          alt: "Blockchain Game Development Company | GameIgnix",
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: "Blockchain Game Development Company | GameIgnix",
-      description: "GameIgnix is a top blockchain game development company crafting NFT, play-to-earn, and Crypto games with cutting-edge design and expert developers.",
-      images: ["https://www.gameignix.com/common/ogimage/blockchain-game-development.jpeg"],
-    },
+        type: "website",
+        siteName: "Softean",
+        locale: "en_US",
+        url: canonical,
+        title: ogTitle,
+        description: ogDescription,
+        images: [
+          {
+            url: ogImage,
+            width: 1200,
+            height: 630,
+            alt: "Blockchain game development company | GameIgnix",
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        site: "@softeanofficial",
+        title: ogTitle,
+        description: ogDescription,
+        images: [
+          {
+            url: ogImage,
+            alt: "Blockchain game development company | GameIgnix",
+          },
+        ],
+      },
   };
 }
 

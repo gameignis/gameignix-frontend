@@ -9,6 +9,12 @@ const UnrealGameClient = dynamic(
 
 export async function generateMetadata(): Promise<Metadata> {
   const canonical = `${SITE}/services/unreal-engine-game-development`;
+
+  const ogImage = `${SITE}/common/ogimage/unreal-engine-game-development-company.jpeg`;
+  const ogTitle = "Unreal Engine Game Development Company | GameIgnix";
+  const ogDescription =
+    "Hire GameIgnix, a top Unreal Engine game development company, to build stunning custom 2D & 3D games. Our Unreal game developers turn ideas into hits.";
+
   return {
       title: "Unreal Engine Game Development Company | GameIgnix",
       description: "Hire GameIgnix, a top Unreal Engine game development company, to build stunning custom 2D & 3D games. Our Unreal game developers turn ideas into hits.",
@@ -25,25 +31,32 @@ export async function generateMetadata(): Promise<Metadata> {
     ],
     alternates: { canonical },
     openGraph: {
-      title: "Unreal Engine Game Development Company | GameIgnix",
-      description: "Hire GameIgnix, a top Unreal Engine game development company, to build stunning custom 2D & 3D games. Our Unreal game developers turn ideas into hits.",
-      url: canonical,
-      siteName: "GameIgnix",
       type: "website",
+      siteName: "Softean",
+      locale: "en_US",
+      url: canonical,
+      title: ogTitle,
+      description: ogDescription,
       images: [
         {
-          url: "https://www.gameignix.com/common/ogimage/unreal-engine-game-development-company.jpeg",
+          url: ogImage,
           width: 1200,
           height: 630,
-          alt: "Unreal Engine Game Development Company | GameIgnix",
+          alt: "Unreal engine game development company - GameIgnix",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Unreal Engine Game Development Company | GameIgnix",
-      description: "Hire GameIgnix, a top Unreal Engine game development company, to build stunning custom 2D & 3D games. Our Unreal game developers turn ideas into hits.",
-      images: ["https://www.gameignix.com/common/ogimage/unreal-engine-game-development-company.jpeg"],
+      site: "@softeanofficial",
+      title: ogTitle,
+      description: ogDescription,
+      images: [
+        {
+          url: ogImage,
+          alt: "Unreal engine game development company - GameIgnix",
+        },
+      ],
     },
   };
 }

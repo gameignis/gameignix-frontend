@@ -8,6 +8,12 @@ const WhiteLabelCasinoClient = dynamic(
 
 export async function generateMetadata(): Promise<Metadata> {
   const canonical = `${SITE}/white-label-casino`;
+
+  const ogImage = `${SITE}/common/ogimage/white-label-casino.jpeg`;
+  const ogTitle = "White Label Online Casino & Crypto Casino Software | GameIgnix";
+  const ogDescription =
+    "Launch your own branded online casino with GameIgnix White Label Casino and Crypto Casino Software solutions built for speed, security, and scalability.";
+
   return {
       title: "White Label Online Casino & Crypto Casino Software | GameIgnix",
       description: "Launch your own branded online casino with GameIgnix White Label Casino and Crypto Casino Software solutions built for speed, security, and scalability.",
@@ -16,6 +22,34 @@ export async function generateMetadata(): Promise<Metadata> {
       alternates: {
         canonical,
       },
+      openGraph: {
+      type: "website",
+      siteName: "Softean",
+      locale: "en_US",
+      url: canonical,
+      title: ogTitle,
+      description: ogDescription,
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: "White Label Online Casino | GameIgnix",
+        },
+      ],
+     },
+     twitter: {
+      card: "summary_large_image",
+      site: "@softeanofficial",
+      title: ogTitle,
+      description: ogDescription,
+      images: [
+        {
+          url: ogImage,
+          alt: "White Label Online Casino | GameIgnix",
+        },
+      ],
+     },
   };
 }
 

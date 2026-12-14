@@ -33,6 +33,24 @@ export default function Footer() {
         </div>
         <div className="flex-1 min-w-[200px] m-[5px] md:m-5">
           <ul className="list-none p-0 mb-4">
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services" aria-label="Game Development Services">Game Development Services</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/game-art-services" aria-label="Game Art Services">Game Art Services</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/web3-game-development" aria-label="Web3 Game Development">Web3 Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/slot-game-development" aria-label="Slot Game Development">Slot Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/unity-game-development" aria-label="Unity Game Development">Unity Game Development</Link></li>
+          </ul>
+        </div>
+         <div className="flex-1 min-w-[200px] m-[5px] md:m-5">
+          <ul className="mb-4">
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/mobile-game-development" aria-label="Mobile Game Development">Mobile Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/casino-game-development" aria-label="Casino Game Development">Casino Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/unreal-engine-game-development" aria-label="Unreal Engine Game Development">Unreal Engine Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/blockchain-game-development" aria-label="Blockchain Game Development">Blockchain Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/poker-game-development" aria-label="Poker Game Development">Poker Game Development</Link></li>
+          </ul>
+        </div>
+        {/* <div className="flex-1 min-w-[200px] m-[5px] md:m-5">
+          <ul className="list-none p-0 mb-4">
             <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="#" aria-label="About us">About us</Link></li>
             <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="services" target="_blank" aria-label="Service">Service</Link></li>
             <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="#" aria-label="Our Game portfolio">Our Game portfolio</Link></li>
@@ -50,7 +68,7 @@ export default function Footer() {
             <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="#" aria-label="Our engagement models">Our engagement models</Link></li>
             <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="#" aria-label="Trusted by happy clients">Trusted by happy clients</Link></li>
           </ul>
-        </div>
+        </div> */}
         <div className="flex-1 min-w-[200px] m-[5px] md:m-5">
           <p className="text-white text-[17px] font-bold mb-2">Social</p>
           <div className="flex flex-wrap mb-6">

@@ -1,13 +1,15 @@
 {
-  "schemaVersion": "1.0",
-  "name": "Gameignix",
-  "description": "Game development resources and tutorials",
-  "url": "https://www.gameignix.com",
-  "resources": [
+  "entries": [
     {
-      "type": "website",
+      "identifier": "urn:air:gameignix.com:site:main",
+      "displayName": "Gameignix",
+      "type": "text/html",
       "url": "https://www.gameignix.com",
-      "description": "Main website"
+      "description": "Game development resources and tutorials.",
+      "representativeQueries": [
+        "game development tutorials",
+        "learn how to build games"
+      ]
     }
   ]
 }

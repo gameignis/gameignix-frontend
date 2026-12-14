@@ -33,20 +33,20 @@ export default function Footer() {
         </div>
         <div className="flex-1 min-w-[200px] m-[5px] md:m-5">
           <ul className="list-none p-0 mb-4">
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services" aria-label="Game Development Services">Game Development Services</Link></li>
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/game-art-services" aria-label="Game Art Services">Game Art Services</Link></li>
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/web3-game-development" aria-label="Web3 Game Development">Web3 Game Development</Link></li>
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/slot-game-development" aria-label="Slot Game Development">Slot Game Development</Link></li>
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/unity-game-development" aria-label="Unity Game Development">Unity Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/services" aria-label="Game Development Services">Game Development Services</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/game-art-services" aria-label="Game Art Services">Game Art Services</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/services/web3-game-development" aria-label="Web3 Game Development">Web3 Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/services/slot-game-development" aria-label="Slot Game Development">Slot Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/services/unity-game-development" aria-label="Unity Game Development">Unity Game Development</Link></li>
           </ul>
         </div>
          <div className="flex-1 min-w-[200px] m-[5px] md:m-5">
           <ul className="mb-4">
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/mobile-game-development" aria-label="Mobile Game Development">Mobile Game Development</Link></li>
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/casino-game-development" aria-label="Casino Game Development">Casino Game Development</Link></li>
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/unreal-engine-game-development" aria-label="Unreal Engine Game Development">Unreal Engine Game Development</Link></li>
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/blockchain-game-development" aria-label="Blockchain Game Development">Blockchain Game Development</Link></li>
-            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[16px] hover:text-[#ff6d00] transition-colors" href="/services/poker-game-development" aria-label="Poker Game Development">Poker Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/services/mobile-game-development" aria-label="Mobile Game Development">Mobile Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/services/casino-game-development" aria-label="Casino Game Development">Casino Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/services/unreal-engine-game-development" aria-label="Unreal Engine Game Development">Unreal Engine Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/services/blockchain-game-development" aria-label="Blockchain Game Development">Blockchain Game Development</Link></li>
+            <li className="mb-[3px] md:mb-[10px]"><Link className="text-white text-[14px] lg:text-[15px] hover:text-[#ff6d00] transition-colors" href="/services/poker-game-development" aria-label="Poker Game Development">Poker Game Development</Link></li>
           </ul>
         </div>
         {/* <div className="flex-1 min-w-[200px] m-[5px] md:m-5">
@@ -70,7 +70,7 @@ export default function Footer() {
           </ul>
         </div> */}
         <div className="flex-1 min-w-[200px] m-[5px] md:m-5">
-          <p className="text-white text-[17px] font-bold mb-2">Social</p>
+          <p className="text-white text-[17px] font-bold mb-2">Follow us on</p>
           <div className="flex flex-wrap mb-6">
             <Link href="https://www.facebook.com/gameignix/" target="_blank" aria-label="facebook" className="mr-[2px] md:mr-1 mb-1 flex items-center justify-center w-7 h-7 md:w-8 md:h-8 rounded-full border-2 hover:text-[#ff6d00] transition-colors">
               <Image src="/common/facebook.webp" alt="facebook" width={16} height={16} className="w-4 h-4 object-contain" />
@@ -91,20 +91,23 @@ export default function Footer() {
               <Image src="/common/youtube.webp" alt="youtube" width={16} height={16} className="w-4 h-4 object-contain" />
             </Link>
           </div>
-          <label htmlFor="language-drop" className="inline-block me-2 text-[15px] md:text-[16px] text-white font-semibold mb-2">Language</label>
+          {/* <label htmlFor="language-drop" className="inline-block me-2 text-[15px] md:text-[16px] text-white font-semibold mb-2">Language</label>
           <select id="language-drop" className="bg-[#222] border border-[#444] rounded-[5px] px-[10px] text-[14px] md:text-[16px] py-[6px] text-white">
             <option>English</option>
             <option>Hindi</option>
             <option>Tamil</option>
-          </select>
+          </select> */}
         </div>
       </div>
-      <div className="flex flex-wrap justify-center gap-[15px] md:gap-24 pt-[25px] pb-4 text-[13px] md:text-[16px] text-white">
+      <div className="flex flex-wrap justify-center gap-[15px] md:gap-24 pt-[25px] pb-4 text-white">
+        <p className="w-full text-[14px] lg:text-[15px] lg:w-auto text-center">Copyright © 2026 GameIgnix. All Rights Reserved.</p>
+      </div>
+      {/* <div className="flex flex-wrap justify-center gap-[15px] md:gap-24 pt-[25px] pb-4 text-[13px] md:text-[16px] text-white">
         <p className="w-full text-[14px] lg:text-[16px] lg:w-auto text-center">Copyright © 2026 GameIgnix. All Rights Reserved.</p>
         <Link href="#" aria-label="Terms of service" className="hover:text-[#ff6d00] text-[14px] lg:text-[16px] transition-colors">Terms of service</Link>
         <Link href="#" aria-label="Privacy policy" className="hover:text-[#ff6d00] text-[14px] lg:text-[16px] transition-colors">Privacy policy</Link>
         <Link href="tel:+91 93603 02009" className="hover:text-[#ff6d00] text-[14px] lg:text-[16px] transition-colors">+91 93603 02009</Link>
-      </div>
+      </div> */}
     </footer>
   );
 }

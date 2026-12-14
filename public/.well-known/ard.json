@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0",
+  "name": "Gameignix",
+  "description": "Game development resources and tutorials",
+  "url": "https://www.gameignix.com",
+  "resources": [
+    {
+      "type": "website",
+      "url": "https://www.gameignix.com",
+      "description": "Main website"
+    }
+  ]
+}
